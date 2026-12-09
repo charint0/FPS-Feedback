@@ -27,37 +27,87 @@ built for Sigma Foveon shooters who find Sigma Photo Pro too slow.
  
 https://www.youtube.com/@FastPhotoSorter
 
-## 📢 Current Release v2.5.2
+## 📢 Current Release v2.7.0
+
+### New
+- **Select several photos** in the strip and the grid: Ctrl/Shift+click, Shift+arrows, Ctrl+A. Stars, labels and reject apply to all of them.
+- **Sort** by file name, capture date, modified date, rating, color label, camera, lens or file type, ascending or descending.
+- **Move or copy photos** to another folder: press M (Shift+M to copy) or drag them onto the folder tree. RAW, JPEG and .xmp of a shot move together, stars and adjustments follow them, and nothing is ever overwritten. Ctrl+Z undoes the last move.
+- **IPTC Info** (Ctrl+Shift+I): view and edit title, caption, keywords and the other IPTC fields of one photo or of many at once.
+- **Second screen** (F2): the current photo full screen on a second monitor, at full resolution, while you work in the grid.
+New Folder from the folder tree, and photo counts that stay up to date after moving.
+
+### Improved
+- File names sort like in Windows Explorer (IMG_9 before IMG_10).
+- Stacking: noise reduction set automatically from the number of merged frames.
+- SD14 and SD15: smoother transition to blown highlights, and sunset colors keep their hue.
+
+### Changed
+- The star filter no longer re-orders photos by rating; the order now comes from Sort By (choose Rating, descending, for the old order).
+
+## Release 2.6.1
+
+### Improved
+- **Import from folders** on your disk. File → Import Photos… also reorganizes an existing archive into dated folders with consistent names. Stars, labels, rotation and develop adjustments now follow the copies.
+- Real capture dates for X3F files. Import reads the capture date of X3F and X3I files without a JPEG twin, instead of the date of the file. Archives restored from a backup end up in the right dated folders.
+- Faster EXIF panel for Merrill and Quattro. Capture date, focal length and color mode are read from the start of the file, without loading the whole preview.
+- Empty view. When the filters hide every photo, the screen says so instead of showing a photo that is not in the strip.
+- Stack window. The save button is now simply Save…: the format is already chosen in the panel.
+
+### Fixed
+- Focal length on dp2 Quattro and dp3 Quattro. The EXIF panel showed 4 mm and 24 mm instead of 30 mm and 50 mm. Some sd Quattro lenses were affected too.
+- Capture time of SD9–SD15 and first-generation DP cameras. It was shown one hour ahead (two in summer), also in exported files.
+- Capture date in exports from Merrill and Quattro. TIFF, JPEG and DNG files now include the date the photo was taken.
+- RAW filter. With only non-RAW photos in the folder, the photo stayed on screen after its thumbnail was hidden.
+- All button. It left the color label filter active although the label buttons looked off.
+- Histogram in the Develop panel. The blue and luminance curves were drawn narrower than red and green.
+
+### Changed
+- "As shot" color mode for Merrill and Quattro. Photos taken in Vivid, Portrait or other modes are now developed in that mode. Before, they were always developed in Standard.
+
+## Release 2.6.0
+
+### New
+- **Import Photos from memory cards**: subfolders by date, optional renaming, a verified copy plus a backup to a second drive, and photos already imported are skipped.
+- **IPTC templates** (author, copyright, keywords, location), applied while importing or later to any selection.
+- **Color labels** (keys 6–9, as in Lightroom) and a label filter.
+- Stars, rejects and labels shared with Lightroom, Bridge and Photo Mechanic through XMP: .xmp sidecars for RAW files, and optionally inside DNG and TIFF. Existing sidecars are updated, never replaced.
+- Exported TIFF, JPEG and DNG files keep the stars, label and IPTC. An X3F exported as DNG reaches Lightroom with its rating.
+- **Grid view**, a zoom navigator, and external editors (Ctrl+E). Merrill and Quattro X3F files are handed to Photoshop as a 16-bit TIFF.
+
+### Fixed
+- Merrill and SD14 at high ISO: cleaner shadows and no more magenta or green blotches.
+- There is also a new User Manual (PDF) that describes every window and setting.
+
+Free update for all license holders. The trial is 21 days with every feature.
+
+## Release 2.5.2
 
 ### New Batch window
-Batch is now its own window (View › Batch Window), replacing the batch options in the Export panel.
-Add photos with B, with Add marked (Ctrl/Shift+click on thumbnails) or with Add all from strip. Remove them with Del.
-The list shows file, folder, rating and settings, and marks the photos that have their own adjustments (picked white balance, exposure, straighten).
-Click a photo to show it in the main window; double-click to open it in the Develop panel.
-Show in strip shows all batch photos in the thumbnail strip, from any folder.
-Choose Each photo's own settings or Same settings for all photos (a preset or the current Develop settings).
-Output: destination folder, Keep folder structure, Skip rejected photos.
-Batches can be saved as lists and loaded again later.
-Convert runs directly from the window, with progress and Stop.
+- Batch is now its own window (View › Batch Window), replacing the batch options in the Export panel.
+- Add photos with B, with Add marked (Ctrl/Shift+click on thumbnails) or with Add all from strip. Remove them with Del.
+- The list shows file, folder, rating and settings, and marks the photos that have their own adjustments (picked white balance, exposure, straighten).
+- **Click a photo** to show it in the main window; double-click to open it in the Develop panel.
+- Show in strip shows all batch photos in the thumbnail strip, from any folder.
+- Choose Each photo's own settings or Same settings for all photos (a preset or the current Develop settings).
+- Output: destination folder, Keep folder structure, Skip rejected photos.
+- Batches can be saved as lists and loaded again later.
+- Convert runs directly from the window, with progress and Stop.
 
 ### Highlight / Shadow warning (J)
-
-When browsing, the zebra shows highlights blown in the RAW data.
-In Develop/Export it updates live with the current settings: **highlights clipped** by the adjustments, and blue stripes over **clipped shadows**.
+- When browsing, the zebra shows highlights blown in the RAW data.
+- In Develop/Export it updates live with the current settings: **highlights clipped** by the adjustments, and blue stripes over **clipped shadows**.
 
 ### Full resolution in Export
-
-The Export preview is now computed at **full resolution**: Noise Reduction, Clarity and Texture look exactly as in the exported file. Previously their effect was barely visible at reduced size.
+- The Export preview is now computed at **full resolution**: Noise Reduction, Clarity and Texture look exactly as in the exported file. Previously their effect was barely visible at reduced size.
 
 ### Viewing
-
 **Clean View** (Tab): full screen with the photo only; rating and navigation keys keep working.
-Improved Full Screen (F11).
-Z toggles between Zoom 100% and Fit, with Fit and 1:1 buttons in the toolbar.
-Keyboard shortcuts are now shown in the menus.
+- Improved Full Screen (F11).
+- Z toggles between Zoom 100% and Fit, with Fit and 1:1 buttons in the toolbar.
+- Keyboard shortcuts are now shown in the menus.
 
 ### Thumbnail strip
-
 New RAW only filter next to the rating filters.
 
 ## Release 2.5.1
