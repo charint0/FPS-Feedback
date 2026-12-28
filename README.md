@@ -27,7 +27,34 @@ built for Sigma Foveon shooters who find Sigma Photo Pro too slow.
  
 https://www.youtube.com/@FastPhotoSorter
 
-## 📢 Current Release v2.7.0
+## 📢 Current Release v3.0.0
+
+### New
+- **AI Denoise** (Develop & Export, Detail tab). A neural network trained on Foveon raw data cleans high-ISO noise and color blotches before the photo is developed. For Merrill cameras and the SD14 from ISO 200, and dp Quattro cameras from ISO 400. It runs on the graphics card when possible, otherwise on the CPU, and takes a few seconds per photo. Your photos never leave your computer. Not used for DNG and stacking.
+- **Light Depth** (Depth tab, also in the stacking window). Light one distance of the scene and darken the rest, using a depth map computed from the photo. Drag the band on the map, or click the map to light that distance; Amount, Softness and Warmth do the rest. Show mask shows the lit area in orange; hold D to see the mask alone.
+- **Interactive histogram**, as in Camera Raw. Drag left or right on the histogram to change Blacks, Shadows, Exposure, Highlights or Whites; the top third changes Contrast. The photo follows the mouse. Hold Shift for fine steps, double-click to reset.
+- **Shadows, Whites and Blacks sliders**, next to Exposure, Contrast, Highlights and Fill Light. All of them are remembered for each photo.
+- **Batch Stack** (File → Batch Stack…). Merges every X3I and every bracketed series of a shoot in one go. FPS finds the brackets from capture time and exposure; you can join, split or skip them before you start.
+- **Better resizing on export**. Choose a long edge in pixels or a percentage, with adjustable sharpness, based on the C3C Image Size algorithm. For TIFF and JPEG.
+- **Filter panel**. Stars, color labels and RAW filters are now in a panel you can drag anywhere, also in the grid.
+- **FPS can start in the grid** (Preferences → General; on by default).
+- **Highlight and shadow warning (J) in the stacking window**.
+- 
+### Improved
+- **SD14: colors**, highlights and skin tones closer to Sigma Photo Pro, with smoother skies near blown areas.
+- **DP Merrill**: richer reds and dark colors, cleaner shadows with fewer dark specks.
+- **First-generation DP cameras**: color casts corrected on DP1 and DP1s.
+- **dp Quattro**: no more green tint in the shadows at ISO 800–3200. sd Quattro H: less color cast in high-ISO shadows.
+- The normal view now uses the color mode set in the camera and the Texture setting, so browsing looks like the developed photo.
+- Develop & Export opens in the right column, under the histogram, which now also shows ISO, focal length, aperture and shutter speed.
+- Sigma Photo Pro is offered in Open in only for X3F and X3I files.
+- 
+### Fixed
+- Clicking another thumbnail with the Develop panel open could leave a low-resolution photo on screen.
+- Clicking the thumbnail of the photo already on screen cleared the histogram.
+- The EXIF panel kept the name of the last photo when a filter hid every photo.
+
+## Release 2.7.0
 
 ### New
 - **Select several photos** in the strip and the grid: Ctrl/Shift+click, Shift+arrows, Ctrl+A. Stars, labels and reject apply to all of them.
